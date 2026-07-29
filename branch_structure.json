@@ -1,0 +1,24 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "chore/ci-green",
+    "fix-1345-protected-route-authorization",
+    "issue-1",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "chore/ci-green": "main",
+    "fix-1345-protected-route-authorization": "main",
+    "issue-1": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "chore/ci-green",
+    "fix-1345-protected-route-authorization",
+    "issue-1",
+    "origin"
+  ]
+}
